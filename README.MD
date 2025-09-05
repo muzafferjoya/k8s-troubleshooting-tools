@@ -125,15 +125,6 @@ kubernetes/
 
 ## 📞 Support
 
-- **SRE Team**: sre@company.com
+- **SRE Team**: muzafferjoya@gmail.com
 - **Documentation**: [Internal Wiki Link]
 - **Issues**: Create ticket in JIRA SRE project
-
-## 📄 License
-
-Internal tool for [Company Name] - Not for external distribution.
-
----
-
-**Maintained by**: SRE Team  
-**Last Updated**: September 2025
